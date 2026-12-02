@@ -1,4 +1,3 @@
-
 import Link from "next/link";
 
 const approaches = [
@@ -12,6 +11,7 @@ const approaches = [
     color: "text-blue-600 dark:text-blue-400",
     background: "bg-blue-500/10",
     border: "hover:border-blue-500/50",
+    layout: "",
     icon: (
       <>
         <rect x="3" y="3" width="18" height="8" rx="2" />
@@ -30,11 +30,31 @@ const approaches = [
     color: "text-emerald-600 dark:text-emerald-400",
     background: "bg-emerald-500/10",
     border: "hover:border-emerald-500/50",
+    layout: "",
     icon: (
       <>
         <rect x="2" y="3" width="20" height="15" rx="2" />
         <path d="M12 18v4M8 22h8" />
         <path d="m8 8-3 3 3 3M16 8l3 3-3 3M13 7l-2 8" />
+      </>
+    ),
+  },
+  {
+    id: "community-libraries",
+    title: "Community Libraries",
+    description:
+      "Explore bibliotecas da comunidade para data fetching, cache, revalidação e gerenciamento de dados assíncronos.",
+    label: "SWR",
+    href: "/nivel-3/community-libraries/",
+    color: "text-violet-600 dark:text-violet-400",
+    background: "bg-violet-500/10",
+    border: "hover:border-violet-500/50",
+    layout: "sm:col-span-2",
+    icon: (
+      <>
+        <path d="M4 6v14M9 6v14M14 6v14" />
+        <path d="m19 6 3 14" />
+        <path d="M2 20h20" />
       </>
     ),
   },
@@ -81,23 +101,25 @@ export default function Nivel3() {
           </span>
 
           <h1 className="mt-5 text-4xl font-bold tracking-tight text-zinc-900 sm:text-5xl dark:text-zinc-50">
-            Client & Server
+            Estratégias de dados
             <span className="text-amber-500">.</span>
           </h1>
 
           <p className="mt-4 max-w-lg text-sm leading-relaxed text-zinc-600 sm:text-base dark:text-zinc-400">
-            Explore diferentes estratégias de processamento
-            e entenda as responsabilidades do cliente
-            e do servidor.
+            Explore diferentes abordagens de processamento,
+            consumo e gerenciamento de dados no React e Next.js.
           </p>
         </header>
 
         {/* Menu de navegação */}
-        <nav aria-label="Estratégias de processamento">
+        <nav aria-label="Estratégias de processamento e gerenciamento de dados">
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2">
 
             {approaches.map((approach) => (
-              <li key={approach.id}>
+              <li
+                key={approach.id}
+                className={approach.layout}
+              >
                 <Link
                   href={approach.href}
                   className={`
@@ -144,13 +166,13 @@ export default function Nivel3() {
 
                     <svg
                       aria-hidden="true"
-                      className={`
+                      className="
                         h-5 w-5 text-zinc-400
                         transition-transform duration-300
                         group-hover:translate-x-1
                         group-hover:-translate-y-1
                         motion-reduce:transform-none
-                      `}
+                      "
                       viewBox="0 0 24 24"
                       fill="none"
                       stroke="currentColor"
@@ -171,7 +193,7 @@ export default function Nivel3() {
                     {approach.description}
                   </p>
 
-                  {/* Tipo de processamento */}
+                  {/* Categoria */}
                   <div className="mt-5">
                     <span
                       className={`
@@ -195,7 +217,9 @@ export default function Nivel3() {
         {/* Rodapé */}
         <footer className="mt-10 flex flex-wrap items-center justify-between gap-2 border-t border-zinc-200 pt-5 text-xs text-zinc-500 dark:border-zinc-800">
           <span>Ambiente de estudos / Nível 3</span>
-          <span>02 abordagens</span>
+          <span>
+            {String(approaches.length).padStart(2, "0")} abordagens
+          </span>
         </footer>
 
       </main>
