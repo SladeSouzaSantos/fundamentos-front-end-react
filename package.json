@@ -9,6 +9,9 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "jose": "^6.2.19",
+    "js-cookie": "^3.0.8",
+    "jsonwebtoken": "^9.0.3",
     "next": "16.4.6",
     "react": "19.3.0",
     "react-dom": "19.3.0",
@@ -16,6 +19,8 @@
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",
+    "@types/js-cookie": "^3",
+    "@types/jsonwebtoken": "^9",
     "@types/node": "^24.11.1",
     "@types/react": "^19",
     "@types/react-dom": "^19",

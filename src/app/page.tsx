@@ -38,6 +38,15 @@ const levels = [
     background: "bg-amber-500/10",
     border: "hover:border-amber-500/50",
   },
+  {
+    id: "04",
+    title: "Nível 4",
+    description: "Autenticação e autorização",
+    href: "/nivel-4/",
+    color: "text-rose-600 dark:text-rose-400",
+    background: "bg-rose-500/10",
+    border: "hover:border-rose-500/50",
+  },
 ];
 
 export default function Home() {
@@ -74,7 +83,14 @@ export default function Home() {
         <nav aria-label="Níveis de aprendizagem">
           <ol className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             {levels.map((level) => (
-              <li key={level.id}>
+              <li
+                key={level.id}
+                className={
+                  levels.length % 2 !== 0 && level.id === levels[levels.length - 1].id
+                    ? "sm:col-span-2"
+                    : ""
+                }
+              >
                 <Link
                   href={level.href}
                   className={`

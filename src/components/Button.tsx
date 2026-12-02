@@ -1,20 +1,17 @@
 "use client";
 
-import { DOMAttributes, FC, ReactNode } from "react";
+import { ButtonHTMLAttributes, FC } from "react";
 
-type ButtonProps = {
-    onClick: DOMAttributes<HTMLButtonElement>["onClick"];
-    children: ReactNode;
-};
-
-export const Button: FC<ButtonProps> = ({ onClick, children }: ButtonProps) => {
-
-    return (
-        <button
-            className="pl-4 bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600 cursor-pointer"
-            onClick={onClick}
-        >
-            {children}
-        </button>
-    );
-}
+export const Button: FC<ButtonHTMLAttributes<HTMLButtonElement>> = ({
+  onClick,
+  children,
+  ...props
+}) => (
+  <button
+    className="border border-blue-500 p-2 rounded cursor-pointer bg-blue-500 hover:bg-blue-900 text-[#fff] font-bold"
+    onClick={onClick}
+    {...props}
+  >
+    {children}
+  </button>
+);
