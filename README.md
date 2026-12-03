@@ -1,36 +1,137 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fundamentos de Front-End com React e Next.js
 
-## Getting Started
+Repositório de estudos práticos dedicado ao desenvolvimento de aplicações web utilizando React, Next.js e TypeScript.
 
-First, run the development server:
+## Objetivo
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+Consolidar os fundamentos do desenvolvimento Front-End moderno por meio de exemplos práticos e progressivos, abrangendo desde a construção de componentes reutilizáveis até estratégias de recuperação de dados, autenticação e autorização.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Este projeto possui finalidade exclusivamente educacional e é atualizado conforme a evolução dos estudos.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Tecnologias utilizadas
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- React
+- Next.js — App Router
+- TypeScript
+- JavaScript
+- Tailwind CSS
+- SWR
+- JOSE
+- JS Cookie
+- Node.js
+- Yarn 4
+- Corepack
 
-## Learn More
+## Conteúdo estudado
 
-To learn more about Next.js, take a look at the following resources:
+### Nível 0 — Fundamentos
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- JSX e TSX.
+- Componentes funcionais.
+- Props e tipagem.
+- Destructuring.
+- Spread e Rest Operators.
+- Renderização de listas.
+- Rotas dinâmicas.
+- Composição de componentes.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Nível 1 — Gerenciamento de estado local
 
-## Deploy on Vercel
+- React Hooks.
+- useState.
+- useEffect.
+- Manipulação de eventos.
+- Componentes controlados.
+- Componentes reutilizáveis.
+- Renderização reativa.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Nível 2 — Gerenciamento de estado compartilhado
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Context API.
+- createContext.
+- useContext.
+- Context Providers.
+- Compartilhamento de estado entre componentes.
+- Persistência com Session Storage.
+- Escopo de contextos utilizando layouts.
+
+### Nível 3 — Data Fetching
+
+- Server Components.
+- Client Components.
+- Server-Side e Client-Side.
+- Fetch API.
+- Promises, async e await.
+- React Suspense.
+- React use().
+- Server Functions.
+- Bibliotecas da comunidade.
+- SWR.
+- Cache e revalidação de dados.
+
+### Nível 4 — Autenticação e autorização
+
+- Autenticação e autorização.
+- JSON Web Token (JWT).
+- Bearer Token.
+- Assinatura e verificação de tokens.
+- Gerenciamento de sessões.
+- Cookies.
+- AuthContext e Custom Hooks.
+- Role-Based Access Control (RBAC).
+- Middleware e proteção de rotas.
+- Route Handlers.
+- Consumo de APIs protegidas.
+- Requisições autenticadas no Client-Side e Server-Side.
+- Funções auxiliares para comunicação HTTP.
+- Renderização condicional baseada no estado de autenticação.
+
+## Organização do projeto
+
+O projeto é organizado em níveis progressivos de aprendizagem, com separação entre páginas, componentes, contextos e funções auxiliares.
+
+- `src/app/` — Páginas, layouts e endpoints HTTP.
+- `src/components/` — Componentes reutilizáveis.
+- `src/context/` — Gerenciamento de estados compartilhados.
+- `src/lib/` — Funções auxiliares e abstrações.
+- `src/middleware.ts` — Interceptação e proteção de rotas.
+
+## Execução local
+
+Pré-requisitos:
+
+- Node.js 24
+- Corepack
+- Yarn 4
+
+Habilite o Corepack:
+
+`corepack enable`
+
+Instale as dependências:
+
+`yarn install`
+
+Configure um arquivo `.env.local` na raiz do projeto com as variáveis:
+
+`JWT_ALGORITHM=HS256`
+
+`JWT_SECRET=<sua-chave-secreta>`
+
+Utilize uma chave secreta gerada localmente e não a versione no Git.
+
+Inicie o servidor de desenvolvimento:
+
+`yarn dev`
+
+Acesse http://localhost:3000.
+
+## Aviso de segurança
+
+As implementações de autenticação e autorização possuem finalidade didática, utilizando usuários fictícios e mecanismos simplificados de gerenciamento de sessão.
+
+O projeto não deve ser considerado uma implementação de segurança pronta para produção.
+
+## Status
+
+Em desenvolvimento contínuo, acompanhando a evolução dos estudos de React e Next.js.
